@@ -1,0 +1,31 @@
+# Example environment variables for the ETL pipeline
+# Copy this file to ".env" and fill in real values before running.
+
+# Input / output
+CSV_PATH=data/sample_data.csv
+DB_PATH=data/etl.db
+TABLE_NAME=sales
+REPORT_DIR=reports
+
+# Azure blob upload
+UPLOAD_TO_AZURE=false
+AZURE_STORAGE_CONNECTION_STRING=
+AZURE_BLOB_SAS_URL=
+AZURE_CONTAINER_NAME=
+AZURE_SQLITE_BLOB_NAME=data/etl.db
+AZURE_REPORT_BLOB_NAME=reports/report.html
+AZURE_UPLOAD_SQLITE=true
+AZURE_UPLOAD_REPORT=true
+
+# Azure SQL (optional)
+READ_FROM_AZURE_SQL=false
+AZURE_SQL_CONNECTION_STRING=
+AZURE_SQL_QUERY=SELECT * FROM sales
+
+# Email (optional)
+SEND_EMAIL=false
+SMTP_USER=
+SMTP_PASS=
+TO_ADDRESS=
+EMAIL_SUBJECT=ETL Report
+EMAIL_BODY_FROM_REPORT=false

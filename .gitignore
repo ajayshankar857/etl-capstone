@@ -1,0 +1,6 @@
+# Ignore local environment secrets and generated files
+.env
+etl_data.db
+reports/
+__pycache__/
+*.pyc
